@@ -61,3 +61,8 @@ Code
 sudo apt install ffmpeg
 ``` 
  or see official documentation on ```https://www.ffmpeg.org/download.html#build-windows``` for installation on your OS.
+
+ ## Project Overview
+
+Here is a look at the main screen of the application:
+![Main application dashboard](Mr-searcher.png)
